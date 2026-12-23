@@ -1,5 +1,5 @@
 adapter,status,series,last_value,last_date,error,source_url,run_utc
-credit_nfci,OK,NFCI,-0.422,2026-12-04,,https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI,2026-12-16T11:56:47Z
-liquidity_net,OK,WALCL-WDTGAL-RRPONTSYD,5.92T,2026-12-09,,FRED graph CSV endpoints,2026-12-16T11:57:13Z
-growth_pmi,ERROR,PMI composite,,,Missing production-safe PMI rows: MY,macro_pack_latest/macro_data.csv,2026-12-16T11:57:13Z
-volatility_vix,OK,VIXCLS,24.6,2026-12-14,,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-16T11:57:22Z
+credit_nfci,OK,NFCI,-0.433,2026-12-11,,https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI,2026-12-23T06:35:05Z
+liquidity_net,OK,WALCL-WDTGAL-RRPONTSYD,5.83T,2026-12-16,,FRED graph CSV endpoints,2026-12-23T06:35:13Z
+growth_pmi,ERROR,PMI composite,,,Missing production-safe PMI rows: MY,macro_pack_latest/macro_data.csv,2026-12-23T06:35:13Z
+volatility_vix,OK,VIXCLS,17.0,2026-12-21,,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-23T06:35:14Z
